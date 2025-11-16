@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+.turbo
+dist
+.DS_Store
+out
+

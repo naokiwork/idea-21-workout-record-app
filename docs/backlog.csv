@@ -1,0 +1,8 @@
+Title,Epic,Type,Priority,Status
+Initialize Next.js TS app scaffold and repo docs,M0,Task,Must,Done
+Create design tokens and base UI (Button/Card/Tabs),M0,Task,Must,In Progress
+Define TypeScript models per spec and validation,M0,Task,Must,Done
+Set up Dexie schema for entities and seed exercises,M0,Task,Must,In Progress
+Implement Notion-like header/shell with routes,M0,Task,Must,In Progress
+Build exercise list with filters and search,M1,Story,Must,Todo
+
